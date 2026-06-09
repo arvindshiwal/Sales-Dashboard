@@ -1,0 +1,45 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite
+*.sqlite3
+*.log
+.env
+.venv/
+venv/
+ENV/
+env/
+*.egg-info/
+*.egg
+*.cache
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Data files
+*.csv
+*.xlsx
+*.xls
+
+# Power BI files
+*.pbix
+
+# VS Code settings
+.vscode/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Python packaging
+build/
+dist/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*.swo
